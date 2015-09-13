@@ -1,0 +1,41 @@
+<keywords content="documentation, help, information, development, user, guide, tutorial" />
+<center>
+<!--<font style="font-size: 22px">'''Dolibarr ERP/CRM'''</font>-->
+
+[[File:Dolibarr logo.png|180px|link=]]
+
+'''The easy to use OpenSource software for business. Be free to manage your small and medium company, freelance or foundation activity'''
+</center>
+
+
+
+
+This wiki contains all documentation ('''users''', '''developers''' and '''translators''' documentation) and resources about Dolibarr ERP/CRM.
+Downloads are available on Dolibarr project web portal (go to http://www.dolibarr.org).
+
+{{Info}}{{InfoEn}}
+
+= [[File:art.png|link=]] The project =
+* [[What Dolibarr Do|What is Dolibarr ?]] - [[FAQ Who use Dolibarr|Who use Dolibarr ?]]
+* [http://www.dolibarr.org/onlinedemo Online demo]
+* [http://www.dolibarr.org/downloads/ Downloads]
+* [[Dolibarr Project|Resources and project organization]]
+* [[Dolibarr foundation|The Dolibarr foundation]]
+
+= [[File:File_Doc_user.png|link=]] Users documentation =
+* [[User documentation]]
+* [[User FAQ]]
+* [[Screenshots]]
+* [[Dolibarr help and support|Help and support center]] (community forum, commercial support...) 
+* [[Security informations]]
+
+= [[File:File_Doc_dev.png|link=]] Developers documentation =
+* [[Developer documentation]]
+* [[Developer FAQ]]
+* [[Dolibarr Project|Resources and project organization]]
+
+= [[File:File_Doc_trans.png|link=]] Translators documentation =
+* [[Translator documentation]]
+
+= [[File:File_Doc_tester.png|link=]] Testers documentation =
+* [[Tester documentation]]
