@@ -1,7 +1,3 @@
-<keywords content="documentation, help, information, development, user, guide, tutorial" />
-<center>
-<!--<font style="font-size: 22px">'''Dolibarr ERP/CRM'''</font>-->
-
 [[File:Dolibarr logo.png|180px|link=]]
 
 '''The easy to use OpenSource software for business. Be free to manage your small and medium company, freelance or foundation activity'''
